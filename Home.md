@@ -1,0 +1,1 @@
+Bienvenidos a la wiki de los móviles veterinarios bahienses, un proyecto creado con la idea de facilitar la gestión de turnos para los móviles de castración de perros y gatos desde dispositivos móviles. Desde aquí voy a documentar el diseño y desarrollo de la aplicación.
